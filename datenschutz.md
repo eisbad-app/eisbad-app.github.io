@@ -5,7 +5,7 @@ permalink: /datenschutz/
 
 # Datenschutzerklärung der App „Eisbad“
 
-Stand: 27. November 2026
+Stand: 29. November 2026
 
 ## Kurz gesagt
 
@@ -22,7 +22,7 @@ E-Mail: [eisbad.app@icloud.com](mailto:eisbad.app@icloud.com)
 
 Eisbad speichert deine Eisbäder, Saunagänge und kalten Duschen mit Datum, Dauer, Temperaturen, Ort, Notizen und gewählten Fotos ausschließlich lokal auf deinem iPhone. Es gibt keine Synchronisierung über unsere Server. Wenn du ein iCloud-Backup deines iPhones nutzt, sichert Apple diese Daten im Rahmen deines Backups.
 
-Fotos wählst du selbst aus. Die App erhält nur Zugriff auf das einzelne gewählte Foto, nicht auf deine Mediathek.
+Fotos wählst du selbst aus der Mediathek aus oder nimmst sie mit der Kamera direkt in der App auf. Bei der Auswahl erhält die App nur Zugriff auf das einzelne gewählte Foto, nicht auf deine Mediathek. Mit der Kamera aufgenommene Fotos speichert die App zusätzlich in deiner Mediathek – dafür fragt iOS nach der Erlaubnis „Fotos hinzufügen“, die nur das Ablegen, nicht das Lesen erlaubt. Das kannst du in der App unter „Einstellungen → Fotos“ ausschalten. Kamera- und Fotozugriff kannst du jederzeit in den iPhone-Einstellungen unter „Datenschutz & Sicherheit“ widerrufen.
 
 Wenn du die App löschst, werden alle Einträge gelöscht. Über „Einstellungen → Export“ kannst du deine Daten vorher als CSV-Datei sichern.
 
@@ -40,15 +40,20 @@ Nur wenn du es erlaubst und nur während du die App nutzt, ermittelt Eisbad dein
 - **die Lufttemperatur abzurufen** – dazu sendet die App die auf etwa 1 km gerundeten Koordinaten und den Zeitpunkt an den Dienst Bright Sky (api.brightsky.dev), der Daten des Deutschen Wetterdienstes bereitstellt;
 - **Badeorte zu suchen** – dein Suchbegriff und der ungefähre Kartenausschnitt gehen an Apple (Apple Karten). Es gilt die Datenschutzrichtlinie von Apple.
 
-Wassertemperaturen lädt die App als öffentliche Messtabellen vom Gewässerkundlichen Dienst Bayern (gkd.bayern.de, Bayerisches Landesamt für Umwelt). Dabei wird kein Standort übertragen.
+Wassertemperaturen lädt die App als öffentliche Messwerte vom Gewässerkundlichen Dienst Bayern (gkd.bayern.de, Bayerisches Landesamt für Umwelt) und von PEGELONLINE der Wasserstraßen- und Schifffahrtsverwaltung des Bundes (pegelonline.wsv.de). Die App lädt dabei alle Messstellen bzw. die Werte einer gewählten Messstelle; dein Standort wird nicht übertragen, die Entfernung berechnet die App auf deinem iPhone.
 
 Bei jedem Abruf erhalten die Dienste technisch bedingt deine IP-Adresse. Rechtsgrundlage ist die Erfüllung der von dir genutzten Funktion (Art. 6 Abs. 1 lit. b DSGVO). Den Ort eines Eintrags speichert die App nur auf deinem iPhone. Den Standortzugriff kannst du jederzeit in den iPhone-Einstellungen unter „Datenschutz → Ortungsdienste → Eisbad“ abschalten.
 
 ## 5. Eisbad-Buddys (freiwillig)
 
-Wenn du die Buddy-Funktion einschaltest, speichert Eisbad in der öffentlichen iCloud-Datenbank von Apple (CloudKit): einen zufällig erzeugten Buddy-Code, deinen selbst gewählten Anzeigenamen sowie Datum und Dauer deines Eisbads. Diese Angaben kann jeder abrufen, dem du deinen Code gibst. Deine Buddys bekommen daraus eine Mitteilung über den Apple-Push-Dienst.
+Wenn du die Buddy-Funktion nutzt, speichert Eisbad Daten in der öffentlichen iCloud-Datenbank von Apple (CloudKit):
 
-Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Meldungen, die älter als 7 Tage sind, löscht die App automatisch, sobald du sie öffnest oder ein neues Eisbad meldest. Wenn du die Funktion ausschaltest, werden alle deine Meldungen sofort gelöscht. Schalte die Funktion deshalb aus, bevor du die App löschst. Für die Speicherung in iCloud gilt die Datenschutzrichtlinie von Apple.
+- **Buddy-Anfragen:** Wenn du jemanden hinzufügst, werden dein zufällig erzeugter Buddy-Code, dein selbst gewählter Vorname, der Code des Empfängers und das Datum gespeichert. Der Empfänger bekommt eine Mitteilung und kann die Anfrage annehmen oder ablehnen. Deine Anfragen löscht die App nach 14 Tagen.
+- **Eisbad-Meldungen:** Ist „Meine Eisbäder an Buddys melden“ eingeschaltet, speichert die App nach einem Eisbad deinen Code und Vornamen, Datum, Uhrzeit, Dauer und Wassertemperatur. Ort, Fotos, Notizen, dein Gefühl und Gesundheitsdaten aus Apple Health werden nie geteilt.
+
+Deine Buddys sehen diese Angaben im Buddy-Feed und bekommen eine Mitteilung über den Apple-Push-Dienst. Technisch kann sie jeder abrufen, der deinen Code kennt – gib ihn deshalb nur an Menschen, denen du vertraust.
+
+Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Meldungen, die älter als 30 Tage sind, löscht die App automatisch, sobald du sie öffnest oder ein neues Eisbad meldest. Wenn du das Melden ausschaltest, werden alle deine Meldungen sofort gelöscht. Schalte die Funktion deshalb aus, bevor du die App löschst. Für die Speicherung in iCloud gilt die Datenschutzrichtlinie von Apple.
 
 ## 6. Teilen und Instagram
 
