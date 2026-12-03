@@ -5,7 +5,7 @@ permalink: /datenschutz/
 
 # Datenschutzerklärung der App „Eisbad“
 
-Stand: 29. November 2026
+Stand: 3. Dezember 2026
 
 ## Kurz gesagt
 
@@ -20,9 +20,11 @@ E-Mail: [eisbad.app@icloud.com](mailto:eisbad.app@icloud.com)
 
 ## 2. Deine Einträge
 
-Eisbad speichert deine Eisbäder, Saunagänge und kalten Duschen mit Datum, Dauer, Temperaturen, Ort, Notizen und gewählten Fotos ausschließlich lokal auf deinem iPhone. Es gibt keine Synchronisierung über unsere Server. Wenn du ein iCloud-Backup deines iPhones nutzt, sichert Apple diese Daten im Rahmen deines Backups.
+Eisbad speichert deine Eisbäder, Saunagänge, kalten Duschen und Wechselbäder mit Datum, Dauer, Temperaturen, Ort, Notizen und gewählten Fotos ausschließlich lokal auf deinem iPhone. Es gibt keine Synchronisierung über unsere Server. Wenn du ein iCloud-Backup deines iPhones nutzt, sichert Apple diese Daten im Rahmen deines Backups.
 
 Fotos wählst du selbst aus der Mediathek aus oder nimmst sie mit der Kamera direkt in der App auf. Bei der Auswahl erhält die App nur Zugriff auf das einzelne gewählte Foto, nicht auf deine Mediathek. Mit der Kamera aufgenommene Fotos speichert die App zusätzlich in deiner Mediathek – dafür fragt iOS nach der Erlaubnis „Fotos hinzufügen“, die nur das Ablegen, nicht das Lesen erlaubt. Das kannst du in der App unter „Einstellungen → Fotos“ ausschalten. Kamera- und Fotozugriff kannst du jederzeit in den iPhone-Einstellungen unter „Datenschutz & Sicherheit“ widerrufen.
+
+Enthält ein gewähltes Foto einen Aufnahmeort, liest die App ihn auf deinem iPhone aus, um dir den Badeort vorzuschlagen. Er wird nicht übertragen. Das in der App gespeicherte Foto wird verkleinert und enthält danach keine GPS-Daten mehr.
 
 Wenn du die App löschst, werden alle Einträge gelöscht. Über „Einstellungen → Export“ kannst du deine Daten vorher als CSV-Datei sichern.
 
@@ -53,11 +55,15 @@ Wenn du die Buddy-Funktion nutzt, speichert Eisbad Daten in der öffentlichen iC
 
 Deine Buddys sehen diese Angaben im Buddy-Feed und bekommen eine Mitteilung über den Apple-Push-Dienst. Technisch kann sie jeder abrufen, der deinen Code kennt – gib ihn deshalb nur an Menschen, denen du vertraust.
 
-Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Meldungen, die älter als 30 Tage sind, löscht die App automatisch, sobald du sie öffnest oder ein neues Eisbad meldest. Wenn du das Melden ausschaltest, werden alle deine Meldungen sofort gelöscht. Schalte die Funktion deshalb aus, bevor du die App löschst. Für die Speicherung in iCloud gilt die Datenschutzrichtlinie von Apple.
+Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Meldungen, die älter als 30 Tage sind, löscht die App automatisch, sobald du sie öffnest oder ein neues Eisbad meldest. Wenn du das Melden ausschaltest, werden alle deine Meldungen sofort gelöscht. Schalte die Funktion deshalb aus, bevor du die App löschst. Für die Speicherung in iCloud gilt die Datenschutzrichtlinie von Apple. CloudKit wird von Apple betrieben; dabei können Daten in die USA übermittelt werden. Apple ist nach dem EU-US Data Privacy Framework zertifiziert.
 
 ## 6. Teilen und Instagram
 
-Wenn du auf „Teilen“ oder „Instagram Story“ tippst, erzeugt die App ein Bild auf deinem iPhone und übergibt es an die von dir gewählte App. Erst dann gelten die Datenschutzbestimmungen dieser App, z. B. von Meta für Instagram. Eisbad selbst überträgt nichts an Meta.
+Wenn du auf „Teilen“ oder „Instagram Story“ tippst, erzeugt die App ein Bild auf deinem iPhone und übergibt es an die von dir gewählte App. Erst dann gelten die Datenschutzbestimmungen dieser App, z. B. von Meta für Instagram. Eisbad selbst überträgt nichts an Meta. Das Bild enthält keine Standortdaten aus deinem Foto.
+
+**„Ich bin im Eisbad“:** Die App erstellt auf deinem iPhone eine Nachricht mit deinem Standort und deiner Rückmeldezeit. Sie wird nur verschickt, wenn du selbst eine App und einen Empfänger auswählst.
+
+**Feedback:** Tippst du in den Einstellungen auf „Feedback & Verbesserungsvorschläge“, öffnet sich deine Mail-App mit einer E-Mail an uns, in der App- und iOS-Version eingetragen sind. Gesendet wird nur, was du selbst abschickst. Wir nutzen deine E-Mail nur, um dir zu antworten.
 
 ## 7. Erinnerungen
 
@@ -71,7 +77,7 @@ Käufe und Abos laufen vollständig über Apple. Wir erhalten keine Zahlungs- od
 
 Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, Einwilligungen jederzeit zu widerrufen. Da fast alle Daten nur auf deinem iPhone liegen, kannst du die meisten Rechte direkt in der App ausüben (Einträge bearbeiten, löschen, exportieren). Für alles andere schreib an die oben genannte E-Mail-Adresse.
 
-Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, z. B. beim Bayerischen Landesamt für Datenschutzaufsicht (BayLDA) in Ansbach.
+Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, z. B. beim Bayerischen Landesamt für Datenschutzaufsicht (BayLDA) in Ansbach (Promenade 18, 91522 Ansbach).
 
 ## 10. Diese Webseite
 
@@ -80,3 +86,5 @@ Diese Webseite wird bei GitHub Pages (GitHub Inc., USA) gehostet. GitHub verarbe
 ## 11. Änderungen
 
 Wenn neue Funktionen andere Daten brauchen, passen wir diese Erklärung an. Die aktuelle Fassung findest du immer unter [eisbad-app.github.io/datenschutz](https://eisbad-app.github.io/datenschutz/).
+
+[Impressum](/impressum/)
