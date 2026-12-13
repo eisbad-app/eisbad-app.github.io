@@ -5,7 +5,7 @@ permalink: /datenschutz/
 
 # Datenschutzerklärung der App „Eisbad“
 
-Stand: 3. Dezember 2026
+Stand: 13. Dezember 2026
 
 ## Kurz gesagt
 
@@ -22,9 +22,11 @@ E-Mail: [eisbad.app@icloud.com](mailto:eisbad.app@icloud.com)
 
 Eisbad speichert deine Eisbäder, Saunagänge, kalten Duschen und Wechselbäder mit Datum, Dauer, Temperaturen, Ort, Notizen und gewählten Fotos ausschließlich lokal auf deinem iPhone. Es gibt keine Synchronisierung über unsere Server. Wenn du ein iCloud-Backup deines iPhones nutzt, sichert Apple diese Daten im Rahmen deines Backups.
 
-Fotos wählst du selbst aus der Mediathek aus oder nimmst sie mit der Kamera direkt in der App auf. Bei der Auswahl erhält die App nur Zugriff auf das einzelne gewählte Foto, nicht auf deine Mediathek. Mit der Kamera aufgenommene Fotos speichert die App zusätzlich in deiner Mediathek – dafür fragt iOS nach der Erlaubnis „Fotos hinzufügen“, die nur das Ablegen, nicht das Lesen erlaubt. Das kannst du in der App unter „Einstellungen → Fotos“ ausschalten. Kamera- und Fotozugriff kannst du jederzeit in den iPhone-Einstellungen unter „Datenschutz & Sicherheit“ widerrufen.
+Fotos (bis zu 10 pro Eintrag) wählst du selbst aus der Mediathek aus oder nimmst sie mit der Kamera direkt in der App auf. Bei der Auswahl erhält die App nur Zugriff auf die gewählten Fotos, nicht auf deine Mediathek. Mit der Kamera aufgenommene Fotos speichert die App zusätzlich in deiner Mediathek – dafür fragt iOS nach der Erlaubnis „Fotos hinzufügen“, die nur das Ablegen, nicht das Lesen erlaubt. Das kannst du in der App unter „Einstellungen → Fotos“ ausschalten. Kamera- und Fotozugriff kannst du jederzeit in den iPhone-Einstellungen unter „Datenschutz & Sicherheit“ widerrufen.
 
 Enthält ein gewähltes Foto einen Aufnahmeort, liest die App ihn auf deinem iPhone aus, um dir den Badeort vorzuschlagen. Er wird nicht übertragen. Das in der App gespeicherte Foto wird verkleinert und enthält danach keine GPS-Daten mehr.
+
+Damit du auf Vorschaukarten gut zu sehen bist, sucht die App mit Apples Bilderkennung auf deinem iPhone nach Personen im Foto. Gespeichert wird nur die Position für den Bildausschnitt. Es findet keine Gesichtserkennung im Sinne einer Identifizierung statt, und nichts davon verlässt dein iPhone.
 
 Wenn du die App löschst, werden alle Einträge gelöscht. Über „Einstellungen → Export“ kannst du deine Daten vorher als CSV-Datei sichern.
 
