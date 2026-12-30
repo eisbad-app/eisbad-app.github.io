@@ -5,7 +5,7 @@ permalink: /datenschutz/
 
 # Datenschutzerklärung der App „Eisbad“
 
-Stand: 13. Dezember 2026
+Stand: 30. Dezember 2026
 
 ## Kurz gesagt
 
@@ -42,9 +42,9 @@ Nur wenn du es erlaubst und nur während du die App nutzt, ermittelt Eisbad dein
 
 - **den nächsten Badesee zu finden** – die Berechnung läuft auf deinem iPhone;
 - **die Lufttemperatur abzurufen** – dazu sendet die App die auf etwa 1 km gerundeten Koordinaten und den Zeitpunkt an den Dienst Bright Sky (api.brightsky.dev), der Daten des Deutschen Wetterdienstes bereitstellt;
-- **Badeorte zu suchen** – dein Suchbegriff und der ungefähre Kartenausschnitt gehen an Apple (Apple Karten). Es gilt die Datenschutzrichtlinie von Apple.
+- **Badeorte zu suchen** – dein Suchbegriff und der ungefähre Kartenausschnitt gehen an Apple (Apple Karten). Um dir zu zeigen, ob es in deinem Bundesland Messwerte zur Wassertemperatur gibt, ermittelt Apple Karten aus deinem Standort das Bundesland. Es gilt die Datenschutzrichtlinie von Apple.
 
-Wassertemperaturen lädt die App als öffentliche Messwerte vom Gewässerkundlichen Dienst Bayern (gkd.bayern.de, Bayerisches Landesamt für Umwelt) und von PEGELONLINE der Wasserstraßen- und Schifffahrtsverwaltung des Bundes (pegelonline.wsv.de). Die App lädt dabei alle Messstellen bzw. die Werte einer gewählten Messstelle; dein Standort wird nicht übertragen, die Entfernung berechnet die App auf deinem iPhone.
+Wassertemperaturen lädt die App als öffentliche Messwerte vom Gewässerkundlichen Dienst Bayern (gkd.bayern.de, Bayerisches Landesamt für Umwelt) und von PEGELONLINE der Wasserstraßen- und Schifffahrtsverwaltung des Bundes (pegelonline.wsv.de) sowie vom Wasserportal des Landes Berlin (wasserportal.berlin.de) und vom Landesamt für Natur, Umwelt und Klima Nordrhein-Westfalen (opengeodata.nrw.de). Die App lädt dabei alle Messstellen bzw. die Werte einer gewählten Messstelle; dein Standort wird nicht übertragen, die Entfernung berechnet die App auf deinem iPhone.
 
 Bei jedem Abruf erhalten die Dienste technisch bedingt deine IP-Adresse. Rechtsgrundlage ist die Erfüllung der von dir genutzten Funktion (Art. 6 Abs. 1 lit. b DSGVO). Den Ort eines Eintrags speichert die App nur auf deinem iPhone. Den Standortzugriff kannst du jederzeit in den iPhone-Einstellungen unter „Datenschutz → Ortungsdienste → Eisbad“ abschalten.
 
